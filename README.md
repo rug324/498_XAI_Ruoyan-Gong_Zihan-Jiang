@@ -39,20 +39,6 @@ Second-semester features, tuition status, and macroeconomic indicators are exclu
 | Shortcut stress test (H3) | SHAP and LIME ranked the shortcut in the Top-3 for 60/60 students. Flipping it changed predicted probability by 0.3517 on average (mean absolute change). Shortcut model test ROC-AUC fell to 0.8394. |
 | Supplementary (not in report) | SHAP Top-3 overlap between the enrollment and first-semester models: 36.11%. |
 
-## Report to notebook map
-
-| Report | Notebook section |
-|---|---|
-| §2, Table 1 | 1–2 (data), 4 (model comparison) |
-| §3, Figure 1 (faithfulness test) | 5.1 |
-| §4, Figures 2–3, Table 2 | 5 (SHAP), 6 (LIME), 7 (comparison and H2 test) |
-| §4.1, Table 3 (case 756) | 7 (disagreement case), 8 (LIME stability) |
-| §5, Table 4 (counterfactuals) | 9 |
-| §6, Figure 4, Table 5 (shortcut) | 10 |
-| §7.2 (abandoned pilot test) | 3 |
-
-Section 3 of the notebook is an earlier pilot faithfulness test on a smaller Random Forest (150 trees, depth 8). It was superseded by Section 5.1 and is kept to document that decision.
-
 ## How to run
 
 1. Open `Final_project_of_498.ipynb` in Google Colab, Jupyter Notebook, or JupyterLab.
