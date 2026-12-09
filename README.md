@@ -1,7 +1,7 @@
 # Testing Explanations of Student Dropout Predictions
 
-DSCI 498 / ECE 350/450: Explainable AI, Final Project
-Ruoyan Gong and Zihan Jiang
+DSCI 498 / ECE 350/450: Explainable AI
+Ruoyan Gong, Zihan Jiang
 
 This project asks whether explanations of a student dropout model can be trusted by academic advisors. We train Random Forest models on enrollment-time and first-semester data, then test three explanation methods (TreeSHAP, LIME, and constrained counterfactuals) for faithfulness, agreement, and robustness, including a stress test with a planted shortcut feature.
 
@@ -10,12 +10,8 @@ This project asks whether explanations of a student dropout model can be trusted
 | File | Description |
 |---|---|
 | `Final_project_of_498.ipynb` | All code and stored outputs |
-| `498_Final_Report.pdf` | Final report |
 | `decision_log.md` | Decision log |
-| `AI_use_reflection.pdf` | AI-use reflection |
 | `README.md` | This file |
-
-(Edit file names to match the repo.)
 
 ## Data
 
